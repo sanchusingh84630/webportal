@@ -27,12 +27,12 @@ public class AnnAttDesDescriptionDependOnMethods {
 	@Test  
 	public void MobileStudentLogin()                ////MobileStudentLogin() runs before the WebStudentLogin() method as TestNG runs the test methods in an alphabetical order.
 	{  
-	System.out.println("Studente");  
+	System.out.println("API");  
 	}  
-	@Test(dependsOnMethods= {"WebStudentLogin"})                                   //  If the 1st test method fails, then the 2nd test method will not run.
+	@Test(dependsOnMethods= {"API"})                                   //  If the 1st test method fails, then the 2nd test method will not run.
 	public void APIStudentLogin()  
 	{  
-	System.out.println("Student login through API");     
+	System.out.println("API");     
 	}  
 	
 	// We know that the TestNG executes the test methods in alphabetical order so, in the above program, APIStudentLogin() will execute first. 
