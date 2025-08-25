@@ -22,12 +22,12 @@ public class AnnAttDesDescriptionDependOnMethods {
 	@Test                     //When the 2nd test method wants to be dependent on the 1st test method, then this could be possible by the use of "dependOnMethods" attribute.
 	public void WebStudentLogin()  
 	{  
-	System.out.println("Student login through web");  
+	System.out.println("Student ");  
 	}  
 	@Test  
 	public void MobileStudentLogin()                ////MobileStudentLogin() runs before the WebStudentLogin() method as TestNG runs the test methods in an alphabetical order.
 	{  
-	System.out.println("Student login through mobile");  
+	System.out.println("Studente");  
 	}  
 	@Test(dependsOnMethods= {"WebStudentLogin"})                                   //  If the 1st test method fails, then the 2nd test method will not run.
 	public void APIStudentLogin()  
